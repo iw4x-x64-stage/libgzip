@@ -257,7 +257,7 @@ main (int argc, char* argv[])
 
     print ("{}", r);
   }
-  catch (const invalid_argument& e)
+  catch (const std::invalid_argument& e)
   {
     println (cerr, "error: {}", e.what ());
     return 1;

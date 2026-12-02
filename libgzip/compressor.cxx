@@ -4,7 +4,6 @@
 #include <libgzip/compressor.hxx>
 
 #include <algorithm> // min(), max(), ranges::copy()
-#include <stdexcept> // invalid_argument
 
 #include <libgzip/contract.hxx>
 
